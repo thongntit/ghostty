@@ -18,7 +18,7 @@ jobs:
   build-and-publish:
     name: Build, test, and publish Apple Silicon
     if: github.repository == 'thongntit/ghostty' && (github.ref == 'refs/heads/dev' || github.ref == 'refs/heads/main')
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 60
     steps:
       - name: Check out source
